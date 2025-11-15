@@ -1,0 +1,14 @@
+[package]
+name = "rgit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+walkdir = "2"
+chrono = "0.4"
+flate2 = { version = "1", features = ["zlib"] }
+sha1 = "0.10"
